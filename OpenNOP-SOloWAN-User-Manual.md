@@ -19,9 +19,9 @@
         make
         make install
 
-## **Manual**
+### **Manual**
 
-  OpenNOP daemon
+**OpenNOP daemon**
 
   Usage: opennopd -h -n
 
@@ -52,8 +52,8 @@
         the maximum transmission unit (MTU). 
         Defaults to: 1500.
 
-  OpenNOP command line client. It allows interacting with opennopd to change 
-  configuration and get information from it. 
+**OpenNOP command line client**
+It allows interacting with opennopd to change configuration and get information from it. 
 
   Usage:  opennop
           opennop [command] [parameter]
