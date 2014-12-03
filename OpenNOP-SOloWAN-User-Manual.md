@@ -12,17 +12,18 @@ To install OpenNOP-SoloWAN:
 
     * For Debian/Ubuntu:
 
-    apt-get install iptables build-essential autoconf autogen psmisc \
-                    libnetfilter-queue-dev libreadline-dev
-    * For RedHat/Fedora:
-    yum install ...
+    `apt-get install iptables build-essential autoconf autogen psmisc libnetfilter-queue-dev libreadline-dev`
 
->     - Compile and install:
->         cd solowan/opennopd/opennop-daemon
->         ./autogen.sh 
->         ./configure
->         make
->         make install
+    * For RedHat/Fedora:
+
+    `yum install ...`
+
+* Compile and install:
+    `cd solowan/opennopd/opennop-daemon`
+    `./autogen.sh `
+    `./configure`
+    `make`
+    `make install`
 
 ### **Manual**
 
