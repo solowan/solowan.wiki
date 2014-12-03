@@ -1,4 +1,4 @@
-Installation
+### **Installation**
 
     To install OpenNOP-SoloWAN:
 
@@ -19,7 +19,7 @@ Installation
         make
         make install
 
-Manual
+## **Manual**
 
   OpenNOP daemon
 
