@@ -1,31 +1,38 @@
 ### **Installation**
 
-    To install OpenNOP-SoloWAN:
+***
 
-    - Download code from git repository:
-        git clone https://github.com/centeropenmiddleware/solowan.git
+To install OpenNOP-SoloWAN:
 
-    - Install required packages:
-        + For Debian/Ubuntu:
-            apt-get install iptables build-essential autoconf autogen psmisc \
-                            libnetfilter-queue-dev libreadline-dev
-        + For RedHat/Fedora:
-            yum install ...
+* Download code from git repository:
 
-    - Compile and install:
-        cd solowan/opennopd/opennop-daemon
-        ./autogen.sh 
-        ./configure
-        make
-        make install
+`git clone https://github.com/centeropenmiddleware/solowan.git`
+
+* Install required packages:
+
+    * For Debian/Ubuntu:
+
+    apt-get install iptables build-essential autoconf autogen psmisc \
+                    libnetfilter-queue-dev libreadline-dev
+    * For RedHat/Fedora:
+    yum install ...
+
+>     - Compile and install:
+>         cd solowan/opennopd/opennop-daemon
+>         ./autogen.sh 
+>         ./configure
+>         make
+>         make install
 
 ### **Manual**
+
+***
 
 **OpenNOP daemon**
 
   Usage: opennopd -h -n
 
-  - Parameters:
+* Parameters:
       + n: Don't fork off as a daemon.
 	  + h: Prints usage message.
 	  + Without parameters: Opennopd runs as a Unix Daemon. The log messages are
