@@ -8,7 +8,7 @@ SoloWAN is a project of the Center for Open Middleware (COM) of Universidad Poli
 You can download OpenNOP-SoloWAN code from [here](https://github.com/centeropenmiddleware/solowan).
 
 ### **Documentation**
-See a brief user manual here.  
+See a brief user manual [here](https://github.com/centeropenmiddleware/solowan/wiki/OpenNOP-SOloWAN-User-Manual).  
 
 ### **License**
 
