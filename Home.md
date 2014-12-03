@@ -1,5 +1,5 @@
 
-# **OpenNOP-SoloWAN**
+# **Welcome to OpenNOP-SoloWAN wiki**
 
     OpenNOP-SoloWAN is an enhanced version of the Open Network Optimization 
     Platform (OpenNOP) developed to add it deduplication capabilities using
