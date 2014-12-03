@@ -135,16 +135,23 @@ OpenNOP-SoloWAN has been mainly tested using iptables for the redirection task. 
 See below some examples of iptables commands to select the traffic to be forwarded to the opennopd:
 
 * Redirect ALL the TCP traffic:
-		# iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP
+
+> # iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP
+
 * Redirect only the HTTP traffic:
-		# iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --sport 80
-		# iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --dport 80
+
+> 		 # iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --sport 80
+> 		 # iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --dport 80
+
 * Redirect FTP control traffic:
-		# iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --sport 21
-		# iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --dport 21
+
+> 		# iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --sport 21
+> 		# iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --dport 21
+
 * Redirect a range of TCP ports:
-		# iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --sport 8000:8999
-		# iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --dport 8000:8999
+
+> 		# iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --sport 8000:8999
+> 		# iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --dport 8000:8999
 
 Note: originally, OpenNOP used a kernel module to do the redirection task. That module is not included in OpenNOP-SoloWAN and has not been extensively tested, although no change made should prevent it from working.
 
