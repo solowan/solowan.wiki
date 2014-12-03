@@ -60,7 +60,7 @@ Usage:
 
 It allows interacting with opennopd to change configuration and get information from it. 
 
-**Usage:  **
+**Usage:**
 
   `opennop`
 
