@@ -22,15 +22,15 @@
     to the OpenNOP original code.
 
     SoloWAN:                 
-        solowan@centeropenmiddleware.com
-        https://github.com/centeropenmiddleware/solowan/wiki
+        solowan at centeropenmiddleware dot com
+        [https://github.com/centeropenmiddleware/solowan/wiki](https://github.com/centeropenmiddleware/solowan/wiki)
 
     OpenNOP:
-        http://www.opennop.org
+        [http://www.opennop.org](http://www.opennop.org)
 
     Center for Open Middleware (COM):
-        http://www.centeropenmiddleware.com
+        [http://www.centeropenmiddleware.com](http://www.centeropenmiddleware.com)
 
     Universidad Politecnica de Madrid (UPM):
-        http://www.upm.es 
+        [http://www.upm.es ](http://www.upm.es ) 
 
