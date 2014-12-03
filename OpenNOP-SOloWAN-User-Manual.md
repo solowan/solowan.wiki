@@ -35,7 +35,8 @@ To install OpenNOP-SoloWAN:
 
 **OpenNOP daemon**
 
-Usage:
+**Usage:**
+
     `opennopd -h -n`
 
 * Parameters:
@@ -62,9 +63,8 @@ It allows interacting with opennopd to change configuration and get information 
 
 **Usage:**
 
-    `opennop`
-
-    `opennop [command] [parameter]`
+`opennop`
+`opennop [command] [parameter]`
 
 With no arguments, opennop starts in interactive (shell) mode and waits for the user to type commnds. With arguments, opennop executes the requested command and returns the result.
 
