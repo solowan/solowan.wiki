@@ -31,34 +31,25 @@ To install OpenNOP-SoloWAN:
 
 **OpenNOP daemon**
 
-  Usage: opennopd -h -n
+Usage:     opennopd -h -n
 
 * Parameters:
-      + n: Don't fork off as a daemon.
-	  + h: Prints usage message.
-	  + Without parameters: Opennopd runs as a Unix Daemon. The log messages are
-        saved to /var/log/syslog file.
+    * n: Don't fork off as a daemon.
+    * h: Prints usage message.
+    * Without parameters: Opennopd runs as a Unix Daemon. The log messages are saved to /var/log/syslog file.
 
-  - Configuration file. At startup OpenNOP read a configuration file located 
-    in /etc/opennop/opennop.conf. The following parameters can be specified 
-    in the file:
-	  - optimization: Sets the optimization algorithm. 
-        Values: compression, deduplication. 
-        Default to: compression.
-      - localid: The local IP used to add the accelerator ID into the 
-        compressed packets. Mandatory parameter. Without a valid IP opennopd
-        does not start.
-	  - thrnum: Number of threads used for optimization. In case of using 
-        deduplication, each thread uses his own dictionary. Recommended in 
-        to set above 1 in case of multiple simultaneous transfers. 
-        Defaults to: 1.
-	  - num_pkt_cache_size: Size in number of packets of the packets cache. 
-        This value should be a power of 2. In case the value is not a power 
-        of 2, it is rounded to the next lower power of 2. 
-        Defaults to: 131072.
-      - pkt_size. Maximum size of packets in bytes. Should be aligned with 
-        the maximum transmission unit (MTU). 
-        Defaults to: 1500.
+* Configuration file. At startup OpenNOP read a configuration file located in /etc/opennop/opennop.conf. The following parameters can be specified in the file:
+    * optimization: Sets the optimization algorithm. 
+      Values: compression, deduplication. 
+      Default to: compression.
+    * localid: The local IP used to add the accelerator ID into the compressed packets. Mandatory parameter. Without a valid IP opennopd does not start.
+    * thrnum: Number of threads used for optimization. In case of using deduplication, each thread uses his own dictionary. 
+      Recommended in to set above 1 in case of multiple simultaneous transfers. 
+      Defaults to: 1.
+    * num_pkt_cache_size: Size in number of packets of the packets cache. This value should be a power of 2. In case the value is not a power of 2, it is rounded to the next lower power of 2. 
+      Defaults to: 131072.
+    * pkt_size. Maximum size of packets in bytes. Should be aligned with the maximum transmission unit (MTU). 
+      Defaults to: 1500.
 
 **OpenNOP command line client**
 
