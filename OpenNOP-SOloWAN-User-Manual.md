@@ -31,7 +31,8 @@ To install OpenNOP-SoloWAN:
 
 **OpenNOP daemon**
 
-Usage:     opennopd -h -n
+Usage:     
+    `opennopd -h -n`
 
 * Parameters:
     * n: Don't fork off as a daemon.
@@ -55,14 +56,14 @@ Usage:     opennopd -h -n
 
 It allows interacting with opennopd to change configuration and get information from it. 
 
-Usage:  
-  opennop
+**Usage:  **
+  `opennop`
 
-  opennop [command] [parameter]
+  `opennop [command] [parameter]`
 
 With no arguments, opennop starts in interactive (shell) mode and waits for the user to type commnds. With arguments, opennop executes the requested command and returns the result.
 
-Commands:
+**Commands:**
 * compression [enable, disable]         
   -> Enable or disable compression optimization. 
 * deduplication [enable, disable]       
@@ -92,35 +93,25 @@ Commands:
 			- sessions: Show the statistics of the sessions established.
 			- traces mask: Show the traces mask.
 
-Traffic forwarding
+**Traffic forwarding**
 
-  To make the traffic available to OpenNOP it has to be redirected from the 
-  Linux kernel to the user-space where the daemon runs. This has been 
-  implemented with a packets queue by using the libnetfilter-queue
-  library.
+To make the traffic available to OpenNOP it has to be redirected from the Linux kernel to the user-space where the daemon runs. This has been implemented with a packets queue by using the libnetfilter-queue library.
 
-  OpenNOP-SoloWAN has been mainly tested using iptables for the redirection
-  task. iptables allows to specify a libnetfilter-queue (NFQUEUE) as the 
-  destination target in order to delegate the process of network packets 
-  to a userspace program. In userspace, opennopd uses libnetfilter_queue 
-  to connect to queue 0 and get the traffic from kernel. 
+OpenNOP-SoloWAN has been mainly tested using iptables for the redirection task. iptables allows to specify a libnetfilter-queue (NFQUEUE) as the destination target in order to delegate the process of network packets to a userspace program. In userspace, opennopd uses libnetfilter_queue to connect to queue 0 and get the traffic from kernel. 
 
-  See below some examples of iptables commands to select the traffic 
-  to be forwarded to the opennopd:
+See below some examples of iptables commands to select the traffic to be forwarded to the opennopd:
 
-	- Redirect ALL the TCP traffic:
+* Redirect ALL the TCP traffic:
 		# iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP
-	- Redirect only the HTTP traffic:
+* Redirect only the HTTP traffic:
 		# iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --sport 80
 		# iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --dport 80
-	- Redirect FTP control traffic:
+* Redirect FTP control traffic:
 		# iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --sport 21
 		# iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --dport 21
-	- Redirect a range of TCP ports:
+* Redirect a range of TCP ports:
 		# iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --sport 8000:8999
 		# iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --dport 8000:8999
 
-  Note: originally, OpenNOP used a kernel module to do the redirection task. 
-  That module is not included in OpenNOP-SoloWAN and has not been extensively 
-  tested, although no change made should prevent it from working.
+Note: originally, OpenNOP used a kernel module to do the redirection task. That module is not included in OpenNOP-SoloWAN and has not been extensively tested, although no change made should prevent it from working.
 
