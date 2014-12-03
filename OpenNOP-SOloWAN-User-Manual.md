@@ -107,14 +107,23 @@ With no arguments, opennop starts in interactive (shell) mode and waits for the 
 
   -> Display information sended by opennopd.
         * [show_parameters]:
+
             * stats in_dedup: Show the compressor statistics.
+
             * stats out_dedup: Show the decompressor statistics.
+
             * version: Show the version of the opennop.
+
             * compression: Show if the compression is enabled or disabled.
+
             * deduplication: Show if the deduplication is enabled or disabled.
+
             * workers: Show the statistics of the workers.
+
             * fetcher:Show the statistics of the fetcher.
+
             * sessions: Show the statistics of the sessions established.
+
             * traces mask: Show the traces mask.
 
 **Traffic forwarding**
