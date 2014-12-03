@@ -12,7 +12,7 @@ Copyright (C) 2014 OpenNOP.org (yaplej at opennop dot org) for the original Open
 
 Copyright (C) 2014 Center for Open Middleware (COM), Universidad Politecnica de Madrid, SPAIN, for the added modules and the modifications to the OpenNOP original code.
 
-## **Links**
+### **Links**
 SoloWAN:                 
 solowan at centeropenmiddleware dot com
 [https://github.com/centeropenmiddleware/solowan/wiki](https://github.com/centeropenmiddleware/solowan/wiki)
