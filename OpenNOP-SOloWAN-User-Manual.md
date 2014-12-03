@@ -19,15 +19,12 @@ To install OpenNOP-SoloWAN:
         `yum install ...`
 
 * Compile and install:
-    `cd solowan/opennopd/opennop-daemon`
 
-    `./autogen.sh `
-
-    `./configure`
-
-    `make`
-
-    `make install`
+>     cd solowan/opennopd/opennop-daemon
+>     ./autogen.sh
+>     ./configure
+>     make
+>     make install
 
 ### **Manual**
 
@@ -36,8 +33,7 @@ To install OpenNOP-SoloWAN:
 **OpenNOP daemon**
 
 **Usage:**
-
-`opennopd -h -n`
+> opennopd -h -n
 
 * Parameters:
     * n: Don't fork off as a daemon.
@@ -62,10 +58,8 @@ To install OpenNOP-SoloWAN:
 It allows interacting with opennopd to change configuration and get information from it. 
 
 **Usage:**
-
-`opennop`
-
-`opennop [command] [parameter]`
+> opennop
+> opennop [command] [parameter]
 
 With no arguments, opennop starts in interactive (shell) mode and waits for the user to type commnds. With arguments, opennop executes the requested command and returns the result.
 
@@ -136,22 +130,22 @@ See below some examples of iptables commands to select the traffic to be forward
 
 * Redirect ALL the TCP traffic:
 
-> # iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP
+>      # iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP
 
 * Redirect only the HTTP traffic:
 
-> 		 # iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --sport 80
-> 		 # iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --dport 80
+>      # iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --sport 80
+>      # iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --dport 80
 
 * Redirect FTP control traffic:
 
-> 		# iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --sport 21
-> 		# iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --dport 21
+>      # iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --sport 21
+>      # iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --dport 21
 
 * Redirect a range of TCP ports:
 
-> 		# iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --sport 8000:8999
-> 		# iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --dport 8000:8999
+>      # iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --sport 8000:8999
+>      # iptables -A FORWARD -j NFQUEUE --queue-num 0 -p TCP --dport 8000:8999
 
 Note: originally, OpenNOP used a kernel module to do the redirection task. That module is not included in OpenNOP-SoloWAN and has not been extensively tested, although no change made should prevent it from working.
 
