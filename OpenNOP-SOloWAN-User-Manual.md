@@ -33,7 +33,7 @@ To install OpenNOP-SoloWAN:
 **OpenNOP daemon**
 
 **Usage:**
-> opennopd -h -n
+>     opennopd -h -n
 
 * Parameters:
     * n: Don't fork off as a daemon.
@@ -58,8 +58,8 @@ To install OpenNOP-SoloWAN:
 It allows interacting with opennopd to change configuration and get information from it. 
 
 **Usage:**
-> opennop
-> opennop [command] [parameter]
+>     opennop
+>     opennop [command] [parameter]
 
 With no arguments, opennop starts in interactive (shell) mode and waits for the user to type commnds. With arguments, opennop executes the requested command and returns the result.
 
