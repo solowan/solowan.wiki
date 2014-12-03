@@ -20,7 +20,7 @@ To install OpenNOP-SoloWAN:
 
 * Compile and install:
 
->     cd solowan/opennopd/opennop-daemon
+>     cd solowan/opennop/opennop-daemon
 >     ./autogen.sh
 >     ./configure
 >     make
