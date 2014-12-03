@@ -53,6 +53,7 @@
         Defaults to: 1500.
 
 **OpenNOP command line client**
+
 It allows interacting with opennopd to change configuration and get information from it. 
 
   Usage:  opennop
