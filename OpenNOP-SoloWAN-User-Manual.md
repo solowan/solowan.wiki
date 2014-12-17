@@ -60,7 +60,7 @@ To install OpenNOP-SoloWAN:
       Maximum value: 4.
 
 
-* A rough estimate of the memory required by the optimizer's data structures is given by (in bytes):
+* Memory usage: A rough estimate of the memory required by the optimizer's data structures is given by (in bytes):
 
 2 x thrnum x num_pkt_cache_size x (pkt_size + 64 x fp_per_pkt x fps_factor)
 
