@@ -16,7 +16,7 @@ To install OpenNOP-SoloWAN:
 
     * For RedHat/Fedora:
 
-        `yum install ...`
+        `yum install iptables psmisc libnetfilter_queue-devel readline-devel`
 
 * Compile and install:
 
@@ -25,6 +25,8 @@ To install OpenNOP-SoloWAN:
 >     ./configure
 >     make
 >     make install
+>     mkdir /etc/opennop
+>     cp opennopd/opennop.conf /etc/opennop
 
 ### **Manual**
 
