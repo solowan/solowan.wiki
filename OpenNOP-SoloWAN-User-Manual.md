@@ -37,7 +37,7 @@ OpenNOP-SoloWAN is able to run inside a docker container.
 
     - Run OpenNOP-SoloWAN container:
 
-        > docker run -d --privileged --net=host germanmg/solowan:0.2 \
+        > docker run -d --privileged --net=host solowan/solowan:v0.1 \
           /home/solowan/opennop/opennop-daemon/opennopd/opennopd -n
 
     - Edit configuration parameters
