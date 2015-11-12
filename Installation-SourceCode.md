@@ -1,10 +1,10 @@
-### **Installation (Source Code)**
+# **Installation (Source Code)**
 
 ***
 
 To install OpenNOP-SoloWAN:
 
-* Download code from git repository:
+1. Download code from git repository:
 
     `git clone https://github.com/centeropenmiddleware/solowan.git`
 
