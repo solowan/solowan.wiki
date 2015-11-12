@@ -13,8 +13,6 @@
 
 1. [OpenNOP Client](OpenNOP Client)
 
-1. [OpenNOP Client](OpenNOP Client)
-
 1. [Traffic forwarding](Traffic forwarding)
 
 1. [References](References)
