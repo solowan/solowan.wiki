@@ -15,7 +15,7 @@ OpenNOP-SoloWAN is able to run inside a docker container.
 
 ### Useful commands
 
-   * docker ps -a     # Get Container ID
+   * Get Container ID `docker ps -a`
    * docker attach -n <container-id> vi /etc/opennop/opennop.conf
    * docker stop <container-id>    # Stop the container
    * docker start <container-id>
