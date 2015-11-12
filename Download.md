@@ -1,5 +1,7 @@
-### **Download**
+## **Download**
 
-* You can download **OpenNOP-SoloWAN source code** from [here](https://github.com/centeropenmiddleware/solowan).
+You can download:
 
-* You can download a **Demo Virtual Machine** with several virtual scenarios from [here](http://goo.gl/gnd9tz).
+* **OpenNOP-SoloWAN source code** from [here](https://github.com/centeropenmiddleware/solowan).
+
+* **Demo Virtual Machine** with several virtual scenarios from [here](http://goo.gl/gnd9tz).
