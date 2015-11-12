@@ -1,7 +1,5 @@
 # **Installation (Source Code)**
 
-***
-
 To install OpenNOP-SoloWAN:
 
 1. Download code from git repository:
