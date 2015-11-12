@@ -15,4 +15,6 @@
 
 1. [Traffic forwarding](Traffic forwarding)
 
+1. [License](License)
+
 1. [References](References)
