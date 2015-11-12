@@ -9,5 +9,4 @@
     2. [Source Code](Installation SourceCode)
     2. [Docker](Installation Docker)
 
-
 1. [Manual](OpenNOP SoloWAN User Manual)
