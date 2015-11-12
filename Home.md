@@ -20,6 +20,6 @@ See a brief user manual [here](https://github.com/centeropenmiddleware/solowan/w
 
 1. [Manual](OpenNOP SoloWAN User Manual)
 
-1. [Lincse](License)
+1. [License](License)
 
 1. [References](References)
