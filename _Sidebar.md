@@ -9,8 +9,12 @@
     2. [Source Code](Installation SourceCode)
     2. [Docker](Installation Docker)
 
-1. [Manual](OpenNOP SoloWAN User Manual)
+1. [OpenNOP Daemon](OpenNOP Daemon)
 
-1. [License](License)
+1. [OpenNOP Client](OpenNOP Client)
+
+1. [OpenNOP Client](OpenNOP Client)
+
+1. [Traffic forwarding](Traffic forwarding)
 
 1. [References](References)
