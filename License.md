@@ -1,4 +1,4 @@
-### **License**
+# **License**
 
 OpenNOP-SoloWAN is distributed as free software under GPL version 3 license. See COPYING file for details on copying and usage.
 
