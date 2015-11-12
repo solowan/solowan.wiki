@@ -10,3 +10,7 @@
     2. [Docker](Installation Docker)
 
 1. [Manual](OpenNOP SoloWAN User Manual)
+
+1. [Lincse](License)
+
+1. [References](References)
