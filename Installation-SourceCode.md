@@ -10,11 +10,11 @@ To install OpenNOP-SoloWAN:
 
 2. Install required packages:
 
-*  For Debian/Ubuntu:
+   *  For Debian/Ubuntu:
 
     `apt-get install iptables build-essential autoconf autogen psmisc libnetfilter-queue-dev libreadline-dev`
 
-* For RedHat/Fedora:
+   * For RedHat/Fedora:
 
     `yum install iptables psmisc libnetfilter_queue-devel readline-devel`
 
