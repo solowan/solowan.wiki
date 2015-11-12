@@ -2,7 +2,7 @@
 
 OpenNOP-SoloWAN is able to run inside a docker container.
 
-1. Download and install docker software. Refer to [docker's official website](https://docs.docker.com/installation) for installation.
+1. Install Docker software. Refer to [docker's official website](https://docs.docker.com/installation) for installation.
 
 1. Download OpenNOP-SoloWAN container
 
