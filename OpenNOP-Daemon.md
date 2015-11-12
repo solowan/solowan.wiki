@@ -1,4 +1,4 @@
-**OpenNOP daemon**
+# **OpenNOP daemon**
 
 **Usage:**
 >     opennopd -h -n
