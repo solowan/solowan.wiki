@@ -1,4 +1,4 @@
-### **References**
+# **References**
 
 * **SoloWAN**: [solowan@centeropenmiddleware.com](solowan@centeropenmiddleware.com)
 
