@@ -11,6 +11,6 @@
 
 1. [Manual](OpenNOP SoloWAN User Manual)
 
-1. [Lincse](License)
+1. [Lincese](License)
 
 1. [References](References)
