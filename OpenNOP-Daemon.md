@@ -3,10 +3,9 @@
 To run OpenNOP Daemon:
 > opennopd [ -h ] [ -n ]
 
-* Parameters:
-    * -n: Don't fork off as a daemon.
-    * -h: Prints usage message.
-    * Without parameters: Opennopd runs as a Unix Daemon. The log messages are saved to /var/log/syslog file.
+* -n: Don't fork off as a daemon.
+* -h: Prints usage message.
+* Without parameters: Opennopd runs as a Unix Daemon. The log messages are saved to /var/log/syslog file.
 
 ***
 
