@@ -7,4 +7,4 @@ You can download:
 
 * **SoloWAN Docker Container** form [here](https://hub.docker.com/r/solowan/solowan/). See the [installation section](https://github.com/centeropenmiddleware/solowan/wiki/Installation%20Docker).
 
-* **Demo Virtual Machine** with several virtual scenarios to test it from [here](http://goo.gl/gnd9tz).
+* **Demo Virtual Machine** with several virtual scenarios to test it from [here](https://goo.gl/YE6QXW).
