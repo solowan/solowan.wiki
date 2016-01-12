@@ -33,4 +33,5 @@ To install OpenNOP-SoloWAN:
     `mkdir /etc/opennop`
 
     `cp opennopd/opennop.conf /etc/opennop` 
+    
     _=> NOTE: Remember to change the localid parameter for each optimizer._
