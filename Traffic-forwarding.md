@@ -31,4 +31,6 @@ See below some examples of iptables commands to select the traffic to be forward
     `iptables -A FORWARD -j NFQUEUE --queue-num 0 --queue-bypass -p TCP --dport 8000:8999`
 
 
-Note: Originally, OpenNOP used a kernel module to do the redirection task. That module is not included in OpenNOP-SoloWAN and has not been extensively tested, although no change made should prevent it from working.
+Note: OpenNOP-SoloWAN only works with TCP traffic.
+
+Note: Originally OpenNOP used a kernel module to do the redirection task. That module is not included in OpenNOP-SoloWAN and has not been extensively tested, although no change made should prevent it from working.
