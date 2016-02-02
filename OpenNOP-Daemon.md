@@ -21,6 +21,8 @@ The following parameters can be specified in the file:
 
 * **_thrnum_**: Number of threads used for optimization. In case of using deduplication, each thread uses his own dictionary. Recommended in to set above 1 in case of multiple simultaneous transfers. Defaults to: 1.
 
+* **_dictionary_**: Permits using a dictionary per thread or a shared dictionary among threads. Values: thread, shared. Default: thread.
+
 * **_num_pkt_cache_size_**: Size in number of packets of the packets cache. This value should be a power of 2. In case the value is not a power of 2, it is rounded to the next lower power of 2. Defaults to: 131072.
 
 * **_pkt_size_**. Maximum size of packets in bytes. Should be aligned with the maximum transmission unit (MTU). Defaults to: 1500.
@@ -35,7 +37,10 @@ The following parameters can be specified in the file:
 
 A rough estimate of the memory required by the optimizer's data structures is given by (in bytes):
 
-**2 x thrnum x num_pkt_cache_size x ( pkt_size + ( 64 x fp_per_pkt x fps_factor ) )**
+* Dictionary per thread: **2 x thrnum x num_pkt_cache_size x ( pkt_size + ( 64 x fp_per_pkt x fps_factor ) )**
+
+* Shared dictionary: **2 x num_pkt_cache_size x ( pkt_size + ( 64 x fp_per_pkt x fps_factor ) )**
+
 
 Where:
 
