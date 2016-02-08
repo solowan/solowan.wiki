@@ -29,7 +29,7 @@ The following parameters can be specified in the file:
 
 * **_fp_per_pkt_**: Number of FPs calculated per packet. Defaults to: 32. Maximum value to: 32.
 
-* **_fps_factor_**: FP hash table factor. The size of FP hash table is calculated multiplying num_pkt_cache_size by fps_factor. Defaults to: 4. Maximum value: 4.
+* **_fps_factor_**: FP hash table factor. The size of FP hash table is calculated multiplying num_pkt_cache_size by fps_factor. Defaults to: 2. Maximum value: 4.
 
 ***
 
