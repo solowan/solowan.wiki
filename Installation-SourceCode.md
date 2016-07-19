@@ -4,7 +4,7 @@ To install OpenNOP-SoloWAN:
 
 1. Download code from git repository:
 
-    `git clone https://github.com/centeropenmiddleware/solowan.git`
+    `git clone https://github.com/solowan/solowan.git`
 
 1. Install required packages:
 
