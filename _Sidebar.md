@@ -1,6 +1,6 @@
-# Contents
-
 [Wiki Home](Home)
+
+## Contents
 
 1. [Download](Download)
 
