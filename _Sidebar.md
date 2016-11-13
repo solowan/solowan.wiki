@@ -4,8 +4,8 @@
 
 1. Installation
 
-    2. [Source Code](Installation SourceCode)
-    2. [Docker](Installation Docker)
+    2. From [source code](Installation SourceCode)
+    2. From [Docker container](Installation Docker)
 
 1. [OpenNOP Daemon](OpenNOP Daemon)
 
