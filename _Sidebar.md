@@ -1,4 +1,4 @@
-### Contents ([Wiki Home](Home))
+### Contents ([wiki home](Home))
 
 1. [Download](Download)
 
