@@ -17,7 +17,7 @@ SoloWAN is a project of the Center for Open Middleware (COM) of Universidad Poli
 
 1. [OpenNOP Client](OpenNOP Client)
 
-1. [SoloWAN Dashboard](SoloWAN Dashboard)
+1. [SoloWAN Dashboard](https://github.com/solowan/dashboard/wiki)
 
 1. [Traffic forwarding](Traffic forwarding)
 
