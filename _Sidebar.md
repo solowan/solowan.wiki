@@ -1,4 +1,4 @@
-### SoloWAN contents ([home](Home))
+**SoloWAN contents** ([home](Home))
 
 1. [Download](Download)
 
