@@ -6,8 +6,6 @@ SoloWAN is a project of the Center for Open Middleware (COM) of Universidad Poli
 
 ### **Table of contents**
 
-1. [Home](Home)
-
 1. [Download](Download)
 
 1. Installation
